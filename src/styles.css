@@ -1,0 +1,19 @@
+.container { max-width: 900px; margin: auto; padding: 20px; font-family: sans-serif; }
+h1 { text-align: center; margin-bottom: 20px; }
+.product-form input { margin: 5px; padding: 5px; width: 150px; }
+.product-form button { margin: 5px; padding: 5px 10px; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; margin-top: 20px; }
+.card { border: 1px solid #ccc; padding: 10px; border-radius: 5px; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+table, th, td { border: 1px solid #ccc; }
+th, td { padding: 10px; text-align: left; }
+button { cursor: pointer; }
+.toggle-btn { margin: 10px 0; padding: 5px 10px; }
+.search-bar { margin: 10px 0; padding: 5px; width: 200px; }
+.pagination { margin-top: 20px; }
+.pagination button { margin: 2px; padding: 5px 10px; }
+.pagination .active { background-color: #007bff; color: white; }
+@media (max-width: 600px) {
+  .card-grid { grid-template-columns: 1fr; }
+  .product-form input { width: 100%; }
+}
